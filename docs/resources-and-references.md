@@ -22,6 +22,7 @@ These references are especially useful for 2025-2026 style interviews focused on
 7. [Chip Huyen blog](https://huyenchip.com/blog/)
 8. [n8n official site](https://n8n.io/)
 9. [n8n documentation](https://docs.n8n.io/)
+10. [Land the Lab: AI engineer interview questions by company and round](https://landthelab.com/ai-engineer-interview-questions)
 
 ## Additional Topics
 
